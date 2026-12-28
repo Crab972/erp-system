@@ -1,0 +1,31 @@
+### 构建产物 ###
+target/
+build/
+dist/
+
+### 前端依赖 ###
+node_modules/
+.vite/
+.vite-temp/
+*.local
+
+### IDE ###
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+
+### 日志与打包文件 ###
+*.log
+*.zip
+*.jar
+*.war
+
+### 本地私有配置 ###
+application-local.yml
+.env
+.env.*
+
+### AI Coding 工具生成的快照文件 ###
+*_2026*
